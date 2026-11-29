@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T15:18:53.072Z",
+  "generatedAt": "2026-11-29T15:21:00.770Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
       "headline": "Next US CPI YoY to exceed 3.7",
-      "summary": "Evidence shows recent upward trend in headline (3.4 to 3.7), energy (3.3 to 3.8), and shelter (3.0 to 3.2) components with MoM at 0.2, implying next print above latest official 3.7.",
-      "asOf": "2026-11-28T15:18:43.459Z",
+      "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-09-30. Prior month 3.4. US CPI index rose 0.2% from the prior month. US CPI food was 2.5% year-over-year in the reference month ending 2026-09-30. Prior month 2.7. US CPI shelter was 3.2% year-over-year in the reference month ending 2026-09-30. Prior month 3.0. US CPI energy was 3.8% year-over-year in the reference month ending 2026-09-30. Prior month 3.3.",
+      "asOf": "2026-11-29T15:20:47.951Z",
       "evidence": [
         {
           "lens": "official",
@@ -17,7 +17,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI Print"
+          "event": "Latest CPI print 3.7% YoY"
         },
         {
           "lens": "official",
@@ -28,7 +28,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI MoM"
+          "event": "Latest CPI MoM 0.2%"
         },
         {
           "lens": "official",
@@ -39,7 +39,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "Latest Food CPI"
+          "event": "Latest food CPI 2.5% YoY"
         },
         {
           "lens": "official",
@@ -50,7 +50,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "Latest Shelter CPI"
+          "event": "Latest shelter CPI 3.2% YoY"
         },
         {
           "lens": "official",
@@ -61,7 +61,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "Latest Energy CPI"
+          "event": "Latest energy CPI 3.8% YoY"
         }
       ],
       "gaps": [
@@ -70,17 +70,17 @@
       ],
       "desk": {
         "median": 45,
-        "dissent": "Historian",
-        "thin": 3,
+        "dissent": "Scholar",
+        "thin": 4,
         "ballotCount": 6
       }
     },
     {
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
-      "headline": "Next HICP > 4.0?",
-      "summary": "Eurozone HICP headline was 4.0% year-over-year in the reference month ending 2026-10-31. Prior month 3.8. Eurozone HICP energy was 21.0% year-over-year in the reference month ending 2026-10-31. Prior month 19.0. Eurozone HICP food was 1.5% year-over-year in the reference month ending 2026-10-31. Prior month 1.3. Eurozone HICP services was 3.3% year-over-year in the reference month ending 2026-10-31. Prior month 3.2. Eurozone HICP core was 2.6% year-over-year in the reference month ending 2026-10-31. Prior month 2.5.",
-      "asOf": "2026-11-28T15:18:52.614Z",
+      "headline": "Next HICP > 4.0",
+      "summary": "Latest print 4.0; rising energy 21.0, food 1.5, services 3.3 and core 2.6 from prior month imply next headline above 4.0.",
+      "asOf": "2026-11-29T15:20:59.629Z",
       "evidence": [
         {
           "lens": "official",
@@ -135,7 +135,7 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "component",
           "relevance": "context",
-          "event": "Core HICP 2.6% YoY"
+          "event": "Core component 2.6% YoY"
         }
       ],
       "gaps": [

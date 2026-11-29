@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:18:53.072Z",
+  "updatedAt": "2026-11-29T15:21:00.770Z",
   "domains": {
     "macro": {
       "fault": "archivist",
@@ -27,14 +27,14 @@
       "updatedAt": "2026-09-27T16:16:15.721Z"
     },
     "us-cpi": {
-      "fault": "aggregator",
-      "order": "Search for the latest monthly US CPI headline YoY series data after 2026-09-30",
-      "updatedAt": "2026-11-28T15:18:44.024Z"
+      "fault": "archivist",
+      "order": "Search for the latest US CPI headline YoY series data after 2026-09-30",
+      "updatedAt": "2026-11-29T15:20:48.938Z"
     },
     "ez-cpi": {
-      "fault": "aggregator",
-      "order": "search for the next Eurozone HICP headline release after October 2026",
-      "updatedAt": "2026-11-28T15:18:53.071Z"
+      "fault": "archivist",
+      "order": "Search for the next Eurozone HICP headline release after October 2026.",
+      "updatedAt": "2026-11-29T15:21:00.769Z"
     }
   }
 }
