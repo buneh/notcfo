@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:28:34.409Z",
+  "updatedAt": "2026-12-07T18:55:01.754Z",
   "domains": {
     "macro": {
       "fault": "archivist",
@@ -28,8 +28,8 @@
     },
     "us-cpi": {
       "fault": "aggregator",
-      "order": "Search for the latest US CPI headline YoY series data after 2026-09-30",
-      "updatedAt": "2026-12-06T15:28:04.095Z"
+      "order": "search for the latest US CPI forecast series for October 2026 and beyond",
+      "updatedAt": "2026-12-07T18:54:33.030Z"
     },
     "ez-cpi": {
       "fault": "aggregator",
