@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T18:55:01.754Z",
+  "generatedAt": "2026-12-08T17:58:09.118Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
       "headline": "Next US CPI YoY to exceed 3.7",
-      "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-09-30. Prior month 3.4. US CPI index rose 0.2% from the prior month. US CPI food was 2.5% year-over-year in the reference month ending 2026-09-30. Prior month 2.7. US CPI shelter was 3.2% year-over-year in the reference month ending 2026-09-30. Prior month 3.0. US CPI energy was 3.8% year-over-year in the reference month ending 2026-09-30. Prior month 3.3.",
-      "asOf": "2026-12-07T18:54:32.428Z",
+      "summary": "Evidence shows recent upward trend in headline (3.4 to 3.7), food stable at 2.5, shelter rising to 3.2, energy jumping to 3.8, and MoM 0.2 implying continued elevation over the latest 3.7 print.",
+      "asOf": "2026-12-08T17:57:32.516Z",
       "evidence": [
         {
           "lens": "official",
@@ -17,7 +17,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI 3.7% YoY Sep 2026"
+          "event": "Latest CPI print 3.7% YoY"
         },
         {
           "lens": "official",
@@ -28,7 +28,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI +0.2% MoM Sep 2026"
+          "event": "Latest CPI MoM 0.2%"
         },
         {
           "lens": "official",
@@ -39,7 +39,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "CPI food 2.5% YoY Sep 2026"
+          "event": "Latest food CPI 2.5% YoY"
         },
         {
           "lens": "official",
@@ -50,7 +50,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "CPI shelter 3.2% YoY Sep 2026"
+          "event": "Latest shelter CPI 3.2% YoY"
         },
         {
           "lens": "official",
@@ -61,7 +61,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "CPI energy 3.8% YoY Sep 2026"
+          "event": "Latest energy CPI 3.8% YoY"
         }
       ],
       "gaps": [
@@ -69,8 +69,8 @@
         "US CPI is monthly. The next print is the following month, not this week."
       ],
       "desk": {
-        "median": 47,
-        "dissent": "Analyst",
+        "median": 48,
+        "dissent": "Contrarian",
         "thin": 3,
         "ballotCount": 6
       }
@@ -78,9 +78,9 @@
     {
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
-      "headline": "Next HICP to print below 3.7",
-      "summary": "Latest official print is 3.7; recent series and components show deceleration implying next release under 3.7.",
-      "asOf": "2026-12-06T15:28:33.682Z",
+      "headline": "Next HICP > 3.7",
+      "summary": "Latest print 3.7; recent series 4.0 then 3.7 with energy at 18.1 and core at 2.4 implies next release exceeds 3.7.",
+      "asOf": "2026-12-08T17:58:08.542Z",
       "evidence": [
         {
           "lens": "official",
@@ -142,8 +142,8 @@
         "Energy here is the HICP energy index, not a Brent quote."
       ],
       "desk": {
-        "median": 45,
-        "dissent": "Contrarian",
+        "median": 46,
+        "dissent": "Analyst",
         "thin": 3,
         "ballotCount": 6
       }
