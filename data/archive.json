@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:22:21.281Z",
+  "updatedAt": "2026-12-10T22:15:25.463Z",
   "domains": {
     "macro": {
       "series": [
@@ -742,6 +742,34 @@
               "unit": "% MoM",
               "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
               "event": "Latest official print 3.7% YoY"
+            },
+            {
+              "observedOn": "2026-11-30",
+              "value": "3.7",
+              "unit": "% YoY",
+              "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
+              "event": "Latest official print 3.7% YoY"
+            },
+            {
+              "observedOn": "2026-11-30",
+              "value": "-0.4",
+              "unit": "% MoM",
+              "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
+              "event": "Latest official print 3.7% YoY"
+            },
+            {
+              "observedOn": "2026-11-30",
+              "value": "3.4",
+              "unit": "% YoY",
+              "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
+              "event": "Latest official print 3.7% YoY"
+            },
+            {
+              "observedOn": "2026-11-30",
+              "value": "3.8",
+              "unit": "% YoY",
+              "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
+              "event": "Latest official print 3.7% YoY"
             }
           ]
         },
@@ -895,7 +923,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-09T20:22:04.030Z"
+      "updatedAt": "2026-12-10T22:15:01.367Z"
     },
     "ez-cpi": {
       "series": [
@@ -1787,7 +1815,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-09T20:22:17.527Z"
+      "updatedAt": "2026-12-10T22:15:22.188Z"
     }
   }
 }
