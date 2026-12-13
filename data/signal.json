@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T21:53:43.256Z",
+  "generatedAt": "2026-12-13T21:10:47.099Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
-      "headline": "Next US CPI YoY to exceed 3.7",
+      "headline": "Next US CPI YoY > 3.7%",
       "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.7. US CPI index rose -0.4% from the prior month. US CPI food was 3.4% year-over-year in the reference month ending 2026-11-30. Prior month 2.5. US CPI shelter was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.2. US CPI energy was 3.8% year-over-year in the reference month ending 2026-11-30. Prior month 3.8.",
-      "asOf": "2026-12-12T21:53:27.439Z",
+      "asOf": "2026-12-13T21:10:16.480Z",
       "evidence": [
         {
           "lens": "official",
@@ -17,7 +17,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI Print"
+          "event": "Latest CPI print 3.7% YoY"
         },
         {
           "lens": "official",
@@ -28,7 +28,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI MoM"
+          "event": "Latest CPI MoM -0.4%"
         },
         {
           "lens": "official",
@@ -39,7 +39,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "Latest Food CPI"
+          "event": "Latest food CPI 3.4% YoY"
         },
         {
           "lens": "official",
@@ -50,7 +50,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "context",
-          "event": "Latest Shelter CPI"
+          "event": "Latest shelter CPI 3.7% YoY"
         },
         {
           "lens": "official",
@@ -61,7 +61,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "component",
           "relevance": "context",
-          "event": "Latest Energy CPI"
+          "event": "Latest energy CPI 3.8% YoY"
         }
       ],
       "gaps": [
@@ -69,9 +69,9 @@
         "US CPI is monthly. The next print is the following month, not this week."
       ],
       "desk": {
-        "median": 48,
-        "dissent": "Skeptic",
-        "thin": 5,
+        "median": 47,
+        "dissent": "Analyst",
+        "thin": 4,
         "ballotCount": 6
       }
     },
@@ -79,8 +79,8 @@
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
       "headline": "Next HICP > 3.7",
-      "summary": "Latest print 3.7 implies next release 4.0.",
-      "asOf": "2026-12-12T21:53:42.745Z",
+      "summary": "Latest print 3.7; recent series 4.0 then 3.7 with energy at 21.0 to 18.1 and core at 2.6 to 2.4 implies next print above 3.7.",
+      "asOf": "2026-12-13T21:10:46.492Z",
       "evidence": [
         {
           "lens": "official",
@@ -91,7 +91,7 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "official",
           "relevance": "direct",
-          "event": "HICP headline 3.7% YoY"
+          "event": "Latest HICP 3.7% YoY"
         },
         {
           "lens": "official",
@@ -102,7 +102,7 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "component",
           "relevance": "context",
-          "event": "HICP energy 18.1% YoY"
+          "event": "Energy 18.1% YoY"
         },
         {
           "lens": "official",
@@ -113,7 +113,7 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "component",
           "relevance": "context",
-          "event": "HICP food 1.7% YoY"
+          "event": "Food 1.7% YoY"
         },
         {
           "lens": "official",
@@ -124,7 +124,7 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "component",
           "relevance": "context",
-          "event": "HICP services 3.1% YoY"
+          "event": "Services 3.1% YoY"
         },
         {
           "lens": "official",
@@ -135,16 +135,16 @@
           "source": "https://data.ecb.europa.eu/data/concepts/hicp",
           "category": "component",
           "relevance": "context",
-          "event": "HICP core 2.4% YoY"
+          "event": "Core 2.4% YoY"
         }
       ],
       "gaps": [
         "Energy here is the HICP energy index, not a Brent quote."
       ],
       "desk": {
-        "median": 45,
-        "dissent": "Scholar",
-        "thin": 4,
+        "median": 48,
+        "dissent": "Skeptic",
+        "thin": 5,
         "ballotCount": 6
       }
     }
