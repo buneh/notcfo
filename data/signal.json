@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T14:50:24.463Z",
+  "generatedAt": "2026-12-22T13:47:16.158Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
-      "headline": "Next US CPI YoY to exceed 3.7",
+      "headline": "Next US CPI YoY > 3.7%",
       "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.7. US CPI index rose -0.4% from the prior month. US CPI food was 3.4% year-over-year in the reference month ending 2026-11-30. Prior month 2.5. US CPI shelter was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.2. US CPI energy was 3.8% year-over-year in the reference month ending 2026-11-30. Prior month 3.8.",
-      "asOf": "2026-12-21T14:44:21.846Z",
+      "asOf": "2026-12-22T13:45:56.605Z",
       "evidence": [
         {
           "lens": "official",
@@ -17,7 +17,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI 3.7% YoY"
+          "event": "Latest CPI print 3.7% YoY"
         },
         {
           "lens": "official",
@@ -28,7 +28,7 @@
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
           "relevance": "direct",
-          "event": "Latest CPI -0.4% MoM"
+          "event": "Latest CPI MoM -0.4%"
         },
         {
           "lens": "official",
@@ -70,8 +70,8 @@
       ],
       "desk": {
         "median": 48,
-        "dissent": "Skeptic",
-        "thin": 4,
+        "dissent": "Analyst",
+        "thin": 5,
         "ballotCount": 6
       }
     },
@@ -79,8 +79,8 @@
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
       "headline": "Next HICP > 3.7",
-      "summary": "Eurozone HICP headline was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 4.0. Eurozone HICP energy was 17.9% year-over-year in the reference month ending 2026-11-30. Prior month 21.0. Eurozone HICP food was 1.6% year-over-year in the reference month ending 2026-11-30. Prior month 1.5. Eurozone HICP services was 3.1% year-over-year in the reference month ending 2026-11-30. Prior month 3.3. Eurozone HICP core was 2.4% year-over-year in the reference month ending 2026-11-30. Prior month 2.6.",
-      "asOf": "2026-12-21T14:50:23.776Z",
+      "summary": "Latest print 3.7; recent series 4.0 then 3.7 with energy at 17.9 and core at 2.4 implies next release exceeds 3.7.",
+      "asOf": "2026-12-22T13:47:15.575Z",
       "evidence": [
         {
           "lens": "official",
@@ -143,8 +143,8 @@
       ],
       "desk": {
         "median": 45,
-        "dissent": "Analyst",
-        "thin": 3,
+        "dissent": "Contrarian",
+        "thin": 2,
         "ballotCount": 6
       }
     }
