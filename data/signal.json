@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T13:28:05.098Z",
+  "generatedAt": "2026-12-24T13:36:23.879Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
-      "headline": "Next US CPI YoY > 3.7%",
-      "summary": "Evidence shows recent upward trend to 3.7% with food and shelter rising, implying next print exceeds latest official 3.7%.",
-      "asOf": "2026-12-23T13:27:36.558Z",
+      "headline": "Next US CPI YoY to exceed 3.7",
+      "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.7. US CPI index rose -0.4% from the prior month. US CPI food was 3.4% year-over-year in the reference month ending 2026-11-30. Prior month 2.5. US CPI shelter was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.2. US CPI energy was 3.8% year-over-year in the reference month ending 2026-11-30. Prior month 3.8.",
+      "asOf": "2026-12-24T13:34:33.874Z",
       "evidence": [
         {
           "lens": "official",
@@ -27,7 +27,7 @@
           "observedOn": "2026-11-30",
           "source": "https://data.bls.gov/timeseries/CUUR0000SA0",
           "category": "official",
-          "relevance": "context",
+          "relevance": "direct",
           "event": "Latest CPI MoM"
         },
         {
@@ -70,17 +70,17 @@
       ],
       "desk": {
         "median": 48,
-        "dissent": "Contrarian",
-        "thin": 6,
+        "dissent": "Analyst",
+        "thin": 5,
         "ballotCount": 6
       }
     },
     {
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
-      "headline": "Next HICP > 3.7",
-      "summary": "Latest print 3.7 implies next release will exceed it based on 4.0 in prior month and rising energy at 21.0.",
-      "asOf": "2026-12-23T13:28:04.498Z",
+      "headline": "Next HICP to print below 3.7",
+      "summary": "Latest official print is 3.7; recent series and components show deceleration implying next release under 3.7.",
+      "asOf": "2026-12-24T13:36:23.403Z",
       "evidence": [
         {
           "lens": "official",
@@ -142,9 +142,9 @@
         "Energy here is the HICP energy index, not a Brent quote."
       ],
       "desk": {
-        "median": 48,
+        "median": 47,
         "dissent": "Contrarian",
-        "thin": 5,
+        "thin": 4,
         "ballotCount": 6
       }
     }
