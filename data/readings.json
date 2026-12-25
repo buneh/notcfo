@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:36:23.879Z",
+  "updatedAt": "2026-12-25T13:28:18.826Z",
   "domains": {
     "macro": {
       "median": 48,
@@ -216,7 +216,7 @@
     "us-cpi": {
       "median": 48,
       "horizon": "1m",
-      "thin": 5,
+      "thin": 4,
       "ballotCount": 6,
       "dissent": "Analyst",
       "spread": 6,
@@ -232,12 +232,25 @@
             "1y": 3.3
           },
           "thin": false,
-          "thesis": "Recent headline CPI has been volatile with sharp rises in spring 2026 followed by moderation, while shelter and food are reaccelerating and energy is stable, pointing to slight downward drift over the forecast horizon but with wide uncertainty bands."
+          "thesis": "Recent energy and shelter acceleration has lifted headline CPI to 3.7% but food and core trends remain soft, producing modest downward drift over the forecast horizon with high uncertainty around energy volatility."
         },
         {
           "role": "skeptic",
           "title": "Skeptic",
-          "probability": 48,
+          "probability": 45,
+          "points": {
+            "1m": 3.6,
+            "3m": 3.5,
+            "6m": 3.4,
+            "1y": 3.3
+          },
+          "thin": false,
+          "thesis": "Recent energy and shelter acceleration has pushed headline CPI to 3.7% but base effects, stable food, and expected energy mean-reversion should produce mild downward drift over the forecast horizon even if monthly prints remain volatile."
+        },
+        {
+          "role": "quant",
+          "title": "Quant",
+          "probability": 49,
           "points": {
             "1m": 3.7,
             "3m": 3.6,
@@ -245,20 +258,7 @@
             "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile with a clear upward trend through mid-2026 followed by a pullback to 3.7% in Nov; energy and shelter components are flat-to-rising while food has accelerated, but base effects and potential energy-price mean-reversion could easily produce prints below the current 3.7% level at every horizon."
-        },
-        {
-          "role": "quant",
-          "title": "Quant",
-          "probability": 48,
-          "points": {
-            "1m": 3.6,
-            "3m": 3.5,
-            "6m": 3.4,
-            "1y": 3.3
-          },
-          "thin": true,
-          "thesis": "Recent energy and shelter acceleration has pushed headline CPI to 3.7% but base effects and moderating food should produce mild net decline over the forecast horizon."
+          "thesis": "Recent monthly prints show headline CPI oscillating between 2.4% and 4.2% with the latest at 3.7%; energy and shelter components are stable-to-rising while food has edged higher, but base effects and modest MoM prints point to slight downward drift over time."
         },
         {
           "role": "historian",
@@ -271,20 +271,20 @@
             "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile with a sharp 0.6% MoM rise in Sep followed by -0.4% in Nov, while food and shelter are reaccelerating and energy is flat, pointing to modest further cooling on net over the forecast horizon."
+          "thesis": "Recent headline CPI has been volatile around 3.4-3.7% with shelter and energy components showing modest upward pressure while food remains stable; absent major shocks, the path is expected to drift gradually lower over the forecast horizon."
         },
         {
           "role": "contrarian",
           "title": "Contrarian",
-          "probability": 45,
+          "probability": 48,
           "points": {
-            "1m": 3.6,
-            "3m": 3.5,
-            "6m": 3.4,
-            "1y": 3.3
+            "1m": 3.7,
+            "3m": 3.6,
+            "6m": 3.6,
+            "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent energy and shelter acceleration plus food rebound are pushing headline higher in late 2026, but the latest -0.4% MoM print and thin forward data suggest modest mean-reversion over the forecast horizon."
+          "thesis": "Recent acceleration in headline CPI to 3.7% from 2.4% earlier in 2026 has been driven by rebounding shelter and food inflation while energy has stabilized; the latest -0.4% MoM print suggests near-term cooling that is likely to be partially offset by base effects and persistent shelter pressures over the forecast horizon."
         },
         {
           "role": "scholar",
@@ -297,18 +297,18 @@
             "1y": 3.6
           },
           "thin": true,
-          "thesis": "Recent headline CPI has shown volatility with an upward spike to 4.2% in May 2026 followed by moderation to 3.4% by August, while the latest 3.7% print reflects mixed component trends including rising food and shelter but stable energy."
+          "thesis": "Recent headline CPI has been volatile with a sharp 3.3 to 4.2 spike earlier in 2026 followed by moderation back to 3.7; shelter and food components are showing mild upward pressure while energy is flat, producing no strong directional bias for near-term prints versus the latest 3.7 reading."
         }
       ],
-      "asOf": "2026-12-24T13:34:33.119Z"
+      "asOf": "2026-12-25T13:25:55.310Z"
     },
     "ez-cpi": {
-      "median": 47,
+      "median": 45,
       "horizon": "1m",
-      "thin": 4,
+      "thin": 3,
       "ballotCount": 6,
-      "dissent": "Contrarian",
-      "spread": 5,
+      "dissent": "Scholar",
+      "spread": 6,
       "ballots": [
         {
           "role": "analyst",
@@ -321,7 +321,7 @@
             "1y": 3.5
           },
           "thin": true,
-          "thesis": "Headline HICP has risen sharply since mid-2026 on surging energy but the latest 3.7% print already reflects the peak energy impulse; core, services and food are all stable-to-soft, so modest further drift lower is the base case at all horizons."
+          "thesis": "Headline HICP has risen sharply since mid-2026 on surging energy inflation that is now decelerating, while food, services and core components remain soft or declining, producing mild downward drift in the overall rate over the forecast horizon."
         },
         {
           "role": "skeptic",
@@ -331,23 +331,23 @@
             "1m": 3.6,
             "3m": 3.5,
             "6m": 3.4,
-            "1y": 3.2
+            "1y": 3.3
           },
           "thin": false,
-          "thesis": "Energy component remains elevated but is decelerating sharply from 21.0% to 17.9% while services and core continue modest cooling, producing a net downward drift in headline that can still produce month-to-month bounces above the latest 3.7% print depending on base effects and volatile energy readings."
+          "thesis": "Energy component remains elevated and volatile while services and core continue mild deceleration, producing a headline path that hovers near but does not strongly trend above the latest 3.7% print over the forecast horizons."
         },
         {
           "role": "quant",
           "title": "Quant",
-          "probability": 48,
+          "probability": 45,
           "points": {
-            "1m": 3.7,
-            "3m": 3.6,
-            "6m": 3.6,
-            "1y": 3.5
+            "1m": 3.6,
+            "3m": 3.5,
+            "6m": 3.4,
+            "1y": 3.2
           },
-          "thin": true,
-          "thesis": "Headline HICP has risen sharply since mid-2026 on surging energy inflation (now +17.9% YoY) while core continues to ease, but base effects and assumed energy stabilization point to modest further drift lower over the forecast horizon."
+          "thin": false,
+          "thesis": "Energy component remains elevated but is decelerating while core, services and food continue modest cooling trend, leading to slight downward drift in headline over the forecast horizon."
         },
         {
           "role": "historian",
@@ -357,39 +357,39 @@
             "1m": 3.7,
             "3m": 3.6,
             "6m": 3.4,
-            "1y": 3.3
+            "1y": 3.2
           },
           "thin": true,
-          "thesis": "Headline HICP has risen sharply since mid-2026 on surging energy prices (now +17.9% YoY), but core and services are still easing and food is flat, so the next prints are likely to stabilize or edge lower unless energy keeps accelerating."
+          "thesis": "Headline HICP has risen sharply in recent months driven by a surge in energy YoY from negative to over 20%, but this base effect is now peaking and services/core are gradually easing, pointing to modest further decline over the forecast horizon."
         },
         {
           "role": "contrarian",
           "title": "Contrarian",
-          "probability": 43,
+          "probability": 45,
           "points": {
             "1m": 3.6,
-            "3m": 3.6,
-            "6m": 3.5,
-            "1y": 3.3
+            "3m": 3.4,
+            "6m": 2.9,
+            "1y": 2.5
           },
-          "thin": true,
-          "thesis": "Energy YoY has surged from 14.3 in Aug to 21.0 in Oct and is now decelerating sharply while services and core continue mild downtrend, so near-term prints likely stay elevated around latest 3.7 before base effects and component moderation pull headline lower over longer horizons."
+          "thin": false,
+          "thesis": "Energy component has spiked sharply to 17.9% but is decelerating from prior month while core, services and food are all flat-to-down, producing modest downward drift in headline after the recent energy-driven rebound."
         },
         {
           "role": "scholar",
           "title": "Scholar",
-          "probability": 48,
+          "probability": 51,
           "points": {
-            "1m": 3.6,
-            "3m": 3.5,
-            "6m": 3.4,
-            "1y": 3.3
+            "1m": 3.7,
+            "3m": 3.6,
+            "6m": 3.6,
+            "1y": 3.5
           },
-          "thin": false,
-          "thesis": "Headline HICP has been climbing since early 2026 on sharply rising energy, but the latest 3.7% print already incorporates the bulk of that surge and recent component momentum is mixed to slightly softer."
+          "thin": true,
+          "thesis": "Headline HICP has risen sharply since mid-2026 on surging energy inflation while core and services continue to ease gradually; near-term path depends on whether energy momentum persists or reverses."
         }
       ],
-      "asOf": "2026-12-24T13:36:22.670Z"
+      "asOf": "2026-12-25T13:28:17.290Z"
     }
   }
 }
