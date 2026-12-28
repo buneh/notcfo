@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:56:45.505Z",
+  "updatedAt": "2026-12-28T16:07:51.140Z",
   "domains": {
     "macro": {
       "median": 48,
@@ -214,11 +214,11 @@
       "asOf": "2026-09-27T16:16:05.752Z"
     },
     "us-cpi": {
-      "median": 48,
+      "median": 47,
       "horizon": "1m",
-      "thin": 5,
+      "thin": 4,
       "ballotCount": 6,
-      "dissent": "Contrarian",
+      "dissent": "Scholar",
       "spread": 6,
       "ballots": [
         {
@@ -232,20 +232,20 @@
             "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile around 3.4-3.8% with shelter and food accelerating while energy is flat; base effects and modest MoM prints point to slight downward drift over time but high uncertainty keeps probabilities near 50."
+          "thesis": "Recent headline CPI has been stable near 3.4-3.7% with mixed component trends (rising food/shelter offset by flat-to-declining energy), while the latest -0.4% MoM print pulls the near-term trajectory slightly lower before base effects and shelter momentum stabilize it around current levels."
         },
         {
           "role": "skeptic",
           "title": "Skeptic",
-          "probability": 48,
+          "probability": 45,
           "points": {
-            "1m": 3.7,
-            "3m": 3.6,
-            "6m": 3.6,
-            "1y": 3.5
+            "1m": 3.6,
+            "3m": 3.5,
+            "6m": 3.4,
+            "1y": 3.3
           },
-          "thin": true,
-          "thesis": "Recent headline CPI has been volatile with a spike to 4.2% in May 2026 followed by gradual decline to 3.4% by August, and the latest 3.7% print reflects mixed component trends (rising food/shelter offset by flat energy); without strong disinflationary drivers visible, the series is likely to hover near current levels with roughly even odds of exceeding 3.7% "
+          "thin": false,
+          "thesis": "Recent energy and food acceleration plus sticky shelter are pushing headline higher in late 2026, but base effects and assumed Fed easing should gradually pull the YoY rate lower over the forecast horizon."
         },
         {
           "role": "quant",
@@ -258,20 +258,20 @@
             "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile around 3.4-3.8% with shelter and energy components showing modest upward pressure while food remains contained, implying roughly even odds of exceeding the latest 3.7% print in the near term before gradual disinflation resumes."
+          "thesis": "Recent monthly prints show headline CPI oscillating between 2.4% and 4.2% with the latest 3.7% print driven by rebounding food and shelter while energy is flat; base effects and component momentum point to modest further drift lower over the forecast horizon."
         },
         {
           "role": "historian",
           "title": "Historian",
-          "probability": 48,
+          "probability": 45,
           "points": {
-            "1m": 3.7,
-            "3m": 3.6,
-            "6m": 3.6,
-            "1y": 3.5
+            "1m": 3.6,
+            "3m": 3.5,
+            "6m": 3.4,
+            "1y": 3.3
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile around 3.4-3.8% with shelter and energy components showing modest upward pressure while food has cooled, but the latest 3.7% print and negative MoM suggest near-term stability or slight decline before longer-term mean reversion."
+          "thesis": "Recent headline CPI has been volatile with a recent -0.4% MoM drop but shelter and energy components are reaccelerating while food is mixed, producing a base effect that keeps the YoY rate near the current 3.7% level over the next year."
         },
         {
           "role": "contrarian",
@@ -284,7 +284,7 @@
             "1y": 3.3
           },
           "thin": false,
-          "thesis": "Recent energy and shelter acceleration plus volatile food component are likely to push CPI modestly higher in near term before base effects and assumed Fed easing pull the trend gradually lower over the year."
+          "thesis": "Recent energy and shelter acceleration plus food rebound are pushing the 3.7% print higher than the prior trend, but the latest -0.4% MoM drop and historical mean-reversion after spikes pull the path gently lower over time."
         },
         {
           "role": "scholar",
@@ -294,13 +294,13 @@
             "1m": 3.7,
             "3m": 3.7,
             "6m": 3.6,
-            "1y": 3.6
+            "1y": 3.5
           },
           "thin": true,
-          "thesis": "Recent headline CPI has been volatile with a clear upward leg from 2.4% in early 2026 to 3.7% by November, but the latest MoM print of -0.4% and stable-to-declining component trends in food, shelter, and energy point to modest mean-reversion rather than continued acceleration."
+          "thesis": "Recent headline CPI has been volatile with a sharp 0.6 MoM rise in Sep followed by -0.4 MoM drop in Nov, while shelter and food are re-accelerating and energy is stable, producing mixed but slightly upward-tilted base effects over the next several prints."
         }
       ],
-      "asOf": "2026-12-27T12:55:22.954Z"
+      "asOf": "2026-12-28T16:00:15.280Z"
     },
     "ez-cpi": {
       "median": 45,
