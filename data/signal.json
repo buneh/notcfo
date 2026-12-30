@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T14:48:19.296Z",
+  "generatedAt": "2026-12-30T13:56:19.667Z",
   "topics": [
     {
       "id": "us-cpi",
       "domain": "US CPI",
-      "headline": "Next US CPI YoY to exceed 3.7",
+      "headline": "Next US CPI YoY > 3.7%",
       "summary": "US CPI headline was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.7. US CPI index rose -0.4% from the prior month. US CPI food was 3.4% year-over-year in the reference month ending 2026-11-30. Prior month 2.5. US CPI shelter was 3.7% year-over-year in the reference month ending 2026-11-30. Prior month 3.2. US CPI energy was 3.8% year-over-year in the reference month ending 2026-11-30. Prior month 3.8.",
-      "asOf": "2026-12-29T14:48:02.135Z",
+      "asOf": "2026-12-30T13:55:59.508Z",
       "evidence": [
         {
           "lens": "official",
@@ -70,8 +70,8 @@
       ],
       "desk": {
         "median": 49,
-        "dissent": "Historian",
-        "thin": 6,
+        "dissent": "Contrarian",
+        "thin": 4,
         "ballotCount": 6
       }
     },
@@ -79,8 +79,8 @@
       "id": "ez-cpi",
       "domain": "Eurozone CPI",
       "headline": "Next HICP > 3.7%",
-      "summary": "Latest print 3.7; recent series 4.0 then 3.7 with energy at 17.9 and core at 2.4 implies next release exceeds 3.7.",
-      "asOf": "2026-12-29T14:48:18.733Z",
+      "summary": "Components show energy rebounding from 17.9 while services and core remain elevated near 3.1 and 2.4, implying the next headline print will exceed the latest 3.7%.",
+      "asOf": "2026-12-30T13:56:18.976Z",
       "evidence": [
         {
           "lens": "official",
@@ -142,8 +142,8 @@
         "Energy here is the HICP energy index, not a Brent quote."
       ],
       "desk": {
-        "median": 43,
-        "dissent": "Historian",
+        "median": 47,
+        "dissent": "Skeptic",
         "thin": 3,
         "ballotCount": 6
       }
